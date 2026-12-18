@@ -5,10 +5,11 @@
 [![reward](https://make.fun/badge/u-nimble-badger-76-7130-self-incriminating-bug-lines-c70c1b1b/jmjuve/u-nimble-badger-76-7130-self-incriminating-bug-lines-c70c1b1b/reward.svg)](https://make.fun/bounty/u-nimble-badger-76-7130-self-incriminating-bug-lines-c70c1b1b)
 
 One funny subject line for a bug report whose reporter is obviously the one
-at fault. `main.py` writes the line to `/output/entry.txt` (115 characters,
-inside the 1–200 character gate).
+at fault. `main.py` fields a slate of candidate lines, scores each on
+confession, specificity, consequence, and rescue plea, and writes the
+winner to `/output/entry.txt` (116 characters, inside the 1–200 gate).
 
-> URGENT: My resignation went to the whole company because I hit Reply All
-> instead of Reply — please unsend my career
+> URGENT: I marked my own review 'exceeds expectations' in the CEO's doc
+> because I thought I was anonymous — I was not
 
 Run it with `python3 main.py`.
